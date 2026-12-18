@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Meet186/LEETCODE-Questions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Meet186/LEETCODE-Questions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Meet186/LEETCODE-Questions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Meet186/LEETCODE-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Meet186/LEETCODE-Questions/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Meet186/LEETCODE-Questions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Meet186/LEETCODE-Questions/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Meet186/LEETCODE-Questions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Meet186/LEETCODE-Questions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Meet186/LEETCODE-Questions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Meet186/LEETCODE-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/Meet186/LEETCODE-Questions/tree/master/3524-find-x-value-of-array-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Meet186/LEETCODE-Questions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/Meet186/LEETCODE-Questions/tree/master/3620-network-recovery-pathways) |
@@ -388,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1140-stone-game-ii](https://github.com/Meet186/LEETCODE-Questions/tree/master/1140-stone-game-ii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Meet186/LEETCODE-Questions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/Meet186/LEETCODE-Questions/tree/master/1872-stone-game-viii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Meet186/LEETCODE-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/Meet186/LEETCODE-Questions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Meet186/LEETCODE-Questions/tree/master/3904-smallest-stable-index-ii) |
 ## Zero-Sum Game
@@ -431,4 +434,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Meet186/LEETCODE-Questions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Meet186/LEETCODE-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
